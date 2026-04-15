@@ -1,0 +1,26 @@
+
+---
+
+# 🔵 Backend `.gitignore` (same, but correct for your setup)
+
+```bash
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+env/
+
+# Environment variables
+.env
+
+# Database
+*.db
+
+# Logs
+*.log
+
+# Editor files
+.vscode/
+.DS_Store
